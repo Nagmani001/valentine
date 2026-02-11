@@ -1,0 +1,22 @@
+{
+  "name": "valentine",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsc -b && node dist/index.js",
+    "ss": "tsc -b && node dist/screenshot.js",
+    "main": "tsc -b && node dist/mainPage.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.21.0",
+  "dependencies": {
+    "@types/axios": "^0.14.4",
+    "axios": "^1.13.5",
+    "puppeteer": "^24.37.2",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
